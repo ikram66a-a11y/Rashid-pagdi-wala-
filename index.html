@@ -12,6 +12,7 @@
       --text: #2b1d14;
       --muted: #6b584d;
       --whatsapp: #25d366;
+      --danger: #c62828;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -53,6 +54,7 @@
     }
     .btn-wa { background: var(--whatsapp); color: #fff; }
     .btn-call { background: var(--accent); color: #2b1d14; }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
 
     /* Sections */
     .container { max-width: 960px; margin: 0 auto; padding: 28px 16px; }
@@ -117,6 +119,14 @@
       font-size: 14px;
       background: #fffdf9;
     }
+    .date-status {
+      font-size: 13px;
+      margin-top: 6px;
+      font-weight: 600;
+      display: none;
+    }
+    .date-status.error { color: var(--danger); display: block; }
+    .date-status.ok { color: #2e7d32; display: block; }
 
     /* Footer */
     footer {
@@ -166,108 +176,4 @@
         <div class="card-body">
           <h3>दूल्हा स्पेशल शाही साफा</h3>
           <div class="price">₹800 से शुरू</div>
-          <p>कस्टमाइज़्ड कलर, कलगी/ब्रोच के साथ और एकदम फ़िनिशिंग वाली बंधाई।</p>
-          <a class="btn btn-wa" href="https://wa.me/919118992822?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20दूल्हा%20स्पेशल%20शाही%20साफा%20बुक%20करना%20है।" target="_blank">WhatsApp पर ऑर्डर करें</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-banner">🎉</div>
-        <div class="card-body">
-          <h3>बारात पगड़ी (थोक पैकेज)</h3>
-          <div class="price">₹100 / पीस से शुरू</div>
-          <p>10, 25, 50 या 100+ बारातियों के लिए एक जैसे रंग व डिज़ाइन की तैयार पगड़ी।</p>
-          <a class="btn btn-wa" href="https://wa.me/919118992823?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20बारात%20पगड़ी%20थोक%20पैकेज%20के%20बारे%20में%20जानकारी%20चाहिए।" target="_blank">WhatsApp पर ऑर्डर करें</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-banner">✨</div>
-        <div class="card-body">
-          <h3>राजस्थानी / बनारसी साफा</h3>
-          <div class="price">₹250 से शुरू</div>
-          <p>जोधपुरी, लहरिया, बंधेज और बनारसी फैब्रिक में इवेंट व सगाई के लिए उपलब्ध।</p>
-          <a class="btn btn-wa" href="https://wa.me/919118992823?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20राजस्थानी/बनारसी%20साफा%20का%20रेट%20और%20फ़ोटो%20चाहिए।" target="_blank">WhatsApp पर ऑर्डर करें</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW TO ORDER -->
-  <section class="container">
-    <h2>ऑर्डर करने के 3 आसान स्टेप</h2>
-    <p class="sub">फ़ोन या WhatsApp से 2 मिनट में अपनी तारीख़ बुक करें</p>
-    <div class="steps">
-      <div class="step"><strong>1. डिज़ाइन चुनें</strong>WhatsApp पर अपनी पसंद का रंग और पगड़ी संख्या बताएं।</div>
-      <div class="step"><strong>2. तारीख़ और लोकेशन भेजें</strong>शादी/इवेंट की तारीख़ और जगह कन्फ़र्म करें।</div>
-      <div class="step"><strong>3. बुकिंग लॉक करें</strong>कन्फ़र्मेशन के बाद समय पर तैयार पगड़ी की डिलीवरी या बंधाई।</div>
-    </div>
-  </section>
-
-  <!-- WHATSAPP BOOKING FORM -->
-  <section class="container">
-    <h2>तुरंत बुकिंग पूछताछ फ़ॉर्म</h2>
-    <p class="sub">डिटेल्स भरकर बटन दबाएं — आपका मैसेज सीधे रशीद साही पगड़ी के WhatsApp पर खुल जाएगा</p>
-    <div class="form-box">
-      <div class="field">
-        <label for="name">आपका नाम</label>
-        <input id="name" type="text" placeholder="जैसे: रमेश कुमार" />
-      </div>
-      <div class="field">
-        <label for="type">पगड़ी का प्रकार</label>
-        <select id="type">
-          <option>दूल्हा स्पेशल शाही साफा</option>
-          <option>बारात पगड़ी (थोक पैकेज)</option>
-          <option>राजस्थानी / बनारसी साफा</option>
-          <option>लाइव साफा बंधाई सर्विस</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="qty">कितनी पगड़ी चाहिए?</label>
-        <input id="qty" type="number" min="1" placeholder="जैसे: 25" />
-      </div>
-      <div class="field">
-        <label for="date">कार्यक्रम की तारीख़</label>
-        <input id="date" type="date" />
-      </div>
-      <div class="field">
-        <label for="city">शहर / गाँव / लोकेशन</label>
-        <input id="city" type="text" placeholder="जैसे: पैलानी / फतेहपुर, उत्तर प्रदेश" />
-      </div>
-      <button class="btn btn-wa" style="width:100%; justify-content:center;" onclick="sendWhatsApp()">💬 WhatsApp पर बुकिंग भेजें</button>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <p><strong>रशीद साही पगड़ी</strong> • उत्तर प्रदेश</p>
-    <p>कॉल / WhatsApp: +91 91189 92822</p>
-  </footer>
-
-  <!-- STICKY MOBILE BAR -->
-  <div class="sticky-bar">
-    <a class="btn btn-call" href="tel:+919118992822">📞 कॉल करें</a>
-    <a class="btn btn-wa" href="https://wa.me/919118992822?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20पगड़ी%20बुकिंग%20करनी%20है।" target="_blank">💬 WhatsApp</a>
-  </div>
-
-  <script>
-    function sendWhatsApp() {
-      const phone = "919118992822";
-      const name = document.getElementById("name").value.trim() || "नहीं बताया";
-      const type = document.getElementById("type").value;
-      const qty = document.getElementById("qty").value.trim() || "नहीं बताया";
-      const date = document.getElementById("date").value || "नहीं बताई";
-      const city = document.getElementById("city").value.trim() || "नहीं बताया";
-
-      const msg = `नमस्ते रशीद साही पगड़ी, मुझे पगड़ी/साफा की बुकिंग करनी है:\n\n` +
-                  `नाम: ${name}\n` +
-                  `प्रकार: ${type}\n` +
-                  `संख्या: ${qty}\n` +
-                  `तारीख़: ${date}\n` +
-                  `लोकेशन: ${city}`;
-
-      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, "_blank");
-    }
-  </script>
-</body>
-</html>
+          <p>कस्टमाइज़्ड कलर, कलगी/ब्रोच के
