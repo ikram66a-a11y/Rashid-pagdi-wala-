@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>रशीद साही पगड़ी | शादी-विवाह पगड़ी एवं साफा बुकिंग</title>
+  <style>
+    :root {
+      --primary: #8b1e2d;      /* शाही मैरून */
+      --accent: #d4a017;       /* गोल्डन */
+      --bg: #fffaf3;           /* हल्का क्रीम */
+      --text: #2b1d14;
+      --muted: #6b584d;
+      --whatsapp: #25d366;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 72px; }
+
+    /* Header / Hero */
+    header {
+      background: linear-gradient(135deg, #5e111d, #8b1e2d);
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px 36px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(212, 160, 23, 0.2);
+      border: 1px solid var(--accent);
+      color: #ffe08a;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    header h1 { font-size: 28px; margin-bottom: 8px; }
+    header p { font-size: 15px; opacity: 0.92; max-width: 520px; margin: 0 auto 20px; }
+
+    .btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 15px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-wa { background: var(--whatsapp); color: #fff; }
+    .btn-call { background: var(--accent); color: #2b1d14; }
+
+    /* Sections */
+    .container { max-width: 960px; margin: 0 auto; padding: 28px 16px; }
+    h2 { font-size: 22px; color: var(--primary); text-align: center; margin-bottom: 6px; }
+    .sub { text-align: center; color: var(--muted); font-size: 14px; margin-bottom: 22px; }
+
+    /* Cards Grid */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #eadbcc;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+    }
+    .card-banner {
+      height: 120px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      background: #f5e6d3;
+      color: var(--primary);
+    }
+    .card-body { padding: 14px; flex: 1; display: flex; flex-direction: column; }
+    .card h3 { font-size: 18px; margin-bottom: 6px; }
+    .price { font-weight: 700; color: var(--primary); margin-bottom: 8px; font-size: 16px; }
+    .card p { font-size: 13.5px; color: var(--muted); margin-bottom: 14px; flex: 1; }
+    .card .btn { width: 100%; justify-content: center; padding: 10px; font-size: 14px; }
+
+    /* Steps */
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .step {
+      background: #fff;
+      border-left: 4px solid var(--accent);
+      padding: 14px;
+      border-radius: 8px;
+      border-top: 1px solid #eadbcc;
+      border-right: 1px solid #eadbcc;
+      border-bottom: 1px solid #eadbcc;
+    }
+    .step strong { color: var(--primary); display: block; margin-bottom: 4px; }
+
+    /* Booking Form */
+    .form-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid #eadbcc;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #d5c3b0;
+      border-radius: 8px;
+      font-size: 14px;
+      background: #fffdf9;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid #eadbcc;
+      margin-top: 20px;
+    }
+
+    /* Sticky Mobile Bar */
+    .sticky-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: #fff;
+      border-top: 1px solid #eadbcc;
+      padding: 10px 14px;
+      display: flex;
+      gap: 10px;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+    }
+    .sticky-bar .btn { flex: 1; justify-content: center; padding: 11px; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div class="badge">शादी-विवाह • बारात • इवेंट बुकिंग</div>
+    <h1>रशीद साही पगड़ी</h1>
+    <p>दूल्हा, बारातियों और हर शुभ अवसर के लिए तैयार व लाइव बंधाई वाली प्रीमियम पगड़ी। फ़ोन या WhatsApp से तुरंत बुकिंग करें।</p>
+    <div class="btn-row">
+      <a class="btn btn-wa" href="https://wa.me/919118992823?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20पगड़ी/साफा%20बुकिंग%20की%20जानकारी%20चाहिए।" target="_blank">💬 WhatsApp पर बुक करें</a>
+      <a class="btn btn-call" href="tel:+919118992823">📞 अभी कॉल करें</a>
+    </div>
+  </header>
+
+  <!-- COLLECTION -->
+  <section class="container">
+    <h2>हमारे लोकप्रिय पगड़ी पैकेज</h2>
+    <p class="sub">रंग और डिज़ाइन आपकी पसंद के अनुसार तैयार होते हैं (ज़रूरत के हिसाब से रेट अपडेट कर सकते हैं)</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-banner">👑</div>
+        <div class="card-body">
+          <h3>दूल्हा स्पेशल शाही साफा</h3>
+          <div class="price">₹800 से शुरू</div>
+          <p>कस्टमाइज़्ड कलर, कलगी/ब्रोच के साथ और एकदम फ़िनिशिंग वाली बंधाई।</p>
+          <a class="btn btn-wa" href="https://wa.me/919118992823?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20दूल्हा%20स्पेशल%20शाही%20साफा%20बुक%20करना%20है।" target="_blank">WhatsApp पर ऑर्डर करें</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-banner">🎉</div>
+        <div class="card-body">
+          <h3>बारात पगड़ी (थोक पैकेज)</h3>
+          <div class="price">₹100 / पीस से शुरू</div>
+          <p>10, 25, 50 या 100+ बारातियों के लिए एक जैसे रंग व डिज़ाइन की तैयार पगड़ी।</p>
+          <a class="btn btn-wa" href="https://wa.me/919118992823?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20बारात%20पगड़ी%20थोक%20पैकेज%20के%20बारे%20में%20जानकारी%20चाहिए।" target="_blank">WhatsApp पर ऑर्डर करें</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-banner">✨</div>
+        <div class="card-body">
+          <h3>राजस्थानी / बनारसी साफा</h3>
+          <div class="price">₹250 से शुरू</div>
+          <p>जोधपुरी, लहरिया, बंधेज और बनारसी फैब्रिक में इवेंट व सगाई के लिए उपलब्ध।</p>
+          <a class="btn btn-wa" href="https://wa.me/919118992823?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20राजस्थानी/बनारसी%20साफा%20का%20रेट%20और%20फ़ोटो%20चाहिए।" target="_blank">WhatsApp पर ऑर्डर करें</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO ORDER -->
+  <section class="container">
+    <h2>ऑर्डर करने के 3 आसान स्टेप</h2>
+    <p class="sub">फ़ोन या WhatsApp से 2 मिनट में अपनी तारीख़ बुक करें</p>
+    <div class="steps">
+      <div class="step"><strong>1. डिज़ाइन चुनें</strong>WhatsApp पर अपनी पसंद का रंग और पगड़ी संख्या बताएं।</div>
+      <div class="step"><strong>2. तारीख़ और लोकेशन भेजें</strong>शादी/इवेंट की तारीख़ और जगह कन्फ़र्म करें।</div>
+      <div class="step"><strong>3. बुकिंग लॉक करें</strong>कन्फ़र्मेशन के बाद समय पर तैयार पगड़ी की डिलीवरी या बंधाई।</div>
+    </div>
+  </section>
+
+  <!-- WHATSAPP BOOKING FORM -->
+  <section class="container">
+    <h2>तुरंत बुकिंग पूछताछ फ़ॉर्म</h2>
+    <p class="sub">डिटेल्स भरकर बटन दबाएं — आपका मैसेज सीधे रशीद साही पगड़ी के WhatsApp पर खुल जाएगा</p>
+    <div class="form-box">
+      <div class="field">
+        <label for="name">आपका नाम</label>
+        <input id="name" type="text" placeholder="जैसे: रमेश कुमार" />
+      </div>
+      <div class="field">
+        <label for="type">पगड़ी का प्रकार</label>
+        <select id="type">
+          <option>दूल्हा स्पेशल शाही साफा</option>
+          <option>बारात पगड़ी (थोक पैकेज)</option>
+          <option>राजस्थानी / बनारसी साफा</option>
+          <option>लाइव साफा बंधाई सर्विस</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="qty">कितनी पगड़ी चाहिए?</label>
+        <input id="qty" type="number" min="1" placeholder="जैसे: 25" />
+      </div>
+      <div class="field">
+        <label for="date">कार्यक्रम की तारीख़</label>
+        <input id="date" type="date" />
+      </div>
+      <div class="field">
+        <label for="city">शहर / गाँव / लोकेशन</label>
+        <input id="city" type="text" placeholder="जैसे: पैलानी / फतेहपुर, उत्तर प्रदेश" />
+      </div>
+      <button class="btn btn-wa" style="width:100%; justify-content:center;" onclick="sendWhatsApp()">💬 WhatsApp पर बुकिंग भेजें</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>रशीद साही पगड़ी</strong> • उत्तर प्रदेश</p>
+    <p>कॉल / WhatsApp: +91 91189 92823</p>
+  </footer>
+
+  <!-- STICKY MOBILE BAR -->
+  <div class="sticky-bar">
+    <a class="btn btn-call" href="tel:+919118992823">📞 कॉल करें</a>
+    <a class="btn btn-wa" href="https://wa.me/919118992823?text=नमस्ते%20रशीद%20साही%20पगड़ी,%20मुझे%20पगड़ी%20बुकिंग%20करनी%20है।" target="_blank">💬 WhatsApp</a>
+  </div>
+
+  <script>
+    function sendWhatsApp() {
+      const phone = "919118992823";
+      const name = document.getElementById("name").value.trim() || "नहीं बताया";
+      const type = document.getElementById("type").value;
+      const qty = document.getElementById("qty").value.trim() || "नहीं बताया";
+      const date = document.getElementById("date").value || "नहीं बताई";
+      const city = document.getElementById("city").value.trim() || "नहीं बताया";
+
+      const msg = `नमस्ते रशीद साही पगड़ी, मुझे पगड़ी/साफा की बुकिंग करनी है:\n\n` +
+                  `नाम: ${name}\n` +
+                  `प्रकार: ${type}\n` +
+                  `संख्या: ${qty}\n` +
+                  `तारीख़: ${date}\n` +
+                  `लोकेशन: ${city}`;
+
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+  </script>
+</body>
+</html>
